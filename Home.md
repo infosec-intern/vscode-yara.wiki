@@ -1,4 +1,4 @@
-![Source - https://raw.githubusercontent.com/blacktop/docker-yara/master/logo.png](images/logo.png)
+![Source: github.com/blacktop/docker-yara](https://raw.githubusercontent.com/blacktop/docker-yara/master/logo.png)
 
 # YARA for Visual Studio Code
 Language support for the YARA pattern matching language
