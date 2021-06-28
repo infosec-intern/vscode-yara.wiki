@@ -1,4 +1,3 @@
-# Module Completion
 Provides completion suggestions for standard YARA modules, including pe, elf, math, and all the others available in the official documentation: https://yara.readthedocs.io/en/latest/modules.html
 
 ## Looking to add or modify a module?
