@@ -15,7 +15,7 @@ Provides completion suggestions for standard YARA modules, including `pe`, `elf`
 
 ![Code Completion](https://github.com/infosec-intern/vscode-yara/raw/v1.6.1/images/module_completion.PNG)
 
-Need to add a custom module? Check the [[Module Completion|completion]] page for more information.
+Need to add a custom module? Check the [[Module Completion|module-completion]] page for more information.
 
 ## View Hex Strings as ASCII
 When hovering over a hex string, this feature converts the hex into ASCII characters and displays it just over the text. Wildcards and special characters are preserved in the conversion.
