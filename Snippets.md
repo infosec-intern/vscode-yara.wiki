@@ -1,7 +1,7 @@
 ## Simple Snippets
 
 Some snippets have been included for basic YARA rule patterns, such as `any/all of them`, `for..of`, and common binary file headers.
-These simple JSON-only snippets can be found in the [yara/snippets/yara.json](https://github.com/infosec-intern/vscode-yara/blob/v1.5.0/yara/snippets/yara.json) file.
+These simple snippets can be found in the [yara/snippets/yara.json](https://github.com/infosec-intern/vscode-yara/blob/v1.5.0/yara/snippets/yara.json) file.
 
 ## Rule Section Snippets
 
