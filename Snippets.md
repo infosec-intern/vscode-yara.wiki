@@ -1,4 +1,3 @@
-# Snippets
 Some snippets have been included for basic YARA rule patterns, such as `any/all of them`, `for..of`, and common binary file headers.
 
 Additionally, each section in a rule (`meta`, `strings`, `condition`) has a toggle-able snippet that can be controlled by the YARA configuration built in to VSCode. If my section snippets interfere with existing ones you've set up, just turn them off!
