@@ -5,7 +5,7 @@ Language support for the YARA pattern matching language
 
 * [[Snippets|snippets]]
 * [[Feature Providers|features]]
-* [[Module Completion|completion]]
+* [[Module Completion|module-completion]]
 
 ## Problems?
 If you encounter an issue with the syntax, feel free to create an issue or pull request!
